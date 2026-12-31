@@ -1,4 +1,6 @@
- # Dental Cavity Detection
+Explore a research prototype for dental image analysis and PDF reporting. Results require professional review.
+
+# Dental Cavity Detection
 
 This repository contains a small dental-cavity analysis project with two parts:
 - Backend: FastAPI service that analyzes uploaded dental X-ray images and returns predictions and a downloadable PDF report.
